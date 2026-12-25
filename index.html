@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>poo</title>
+    </head>
+    <style>
+        body{
+            color:lightcoral;
+            background-color: blanchedalmond;
+            font-size: 30px;
+            text-align: center;
+        }
+        input{
+            color:blue;
+              width:50%;
+            height: 40px;
+            font-size: 25px;
+            text-align: center;
+         
+        }
+        button{
+            font-size:25px ;
+            padding:10px ;
+        }
+        .box{
+             
+            
+            margin: 100px; ;
+            padding:40px ;
+
+        }
+    </style>
+    <body>
+        <div class="box">
+        <form >
+            <fieldset>
+                <p >calaet</p>
+
+NUM1:<input type="number" id="n1" placeholder="entr number 1:"> <br><hr>
+NUM2:<input type="number" id="n2" placeholder="entr number 2:"> <br><hr>
+oprtion:<input type="text" id="opr" placeholder="entr oprtion:+-/*"> <br><hr>
+<button type="button"  onclick="culcolet()">culcolet</button>
+<input id="reslat"  placeholder="الناتج"> 
+<button type="reset">clear</button>
+            
+</fieldset>
+</form>
+        
+        </div>
+<script>
+
+
+
+
+function culcolet() {
+
+    let num1 = Number(document.getElementById("n1").value);
+    let num2 = Number(document.getElementById("n2").value);
+    let opr = document.getElementById("opr").value;
+
+    let result = 0;
+
+    if (opr == "+") {
+        result = num1 + num2;
+    }
+    else if (opr == "-") {
+        result = num1 - num2;
+    }
+    else if (opr == "*") {
+        result = num1 * num2;
+    }
+    else if (opr == "/") {
+        result = num2 == 0 ? "Error" : num1 / num2;
+    }
+    else if(opr == "**") {
+        result = num1**num2;}
+
+        else if (opr == "%") {
+    result = num1 % num2;
+}
+
+else if(opr=="sqr1"){
+    result=Math.sqrt(num1);
+}
+    else if(opr=="sqr2"){
+result=Math.sqrt(num2);
+    }
+
+    else {
+        result = "Wrong operation";
+    }
+    
+
+    document.getElementById("reslat").value = result;
+
+    }
+
+
+</script>
+
+    </body>
+</html>
